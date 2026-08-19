@@ -1,7 +1,7 @@
 %% Main_Thesis_Reproduction.m
 % Tanay Raote (25220655) | BSEN40090 | UCD
 % Supervisors: Prof. Colm O'Donnell, Dr. Zhenjiao Du
-%
+% Please refer to the readme file for instructions on how to run the code
 % Runs LOOCV for all four models (MLR, Ridge, RF, XGBoost) across three
 % targets and two feature configs, then saves Table 4, Figure 6, and
 % Figure 7 to the output folder.

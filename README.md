@@ -1,8 +1,11 @@
 Cheddar Cheese Manufacturing - Cutting Time Prediction Model
 
 Tanay Raote (25220655)
-MSc Biosystems Engineering, University College Dublin
+
+MSEng Food Engineering, University College Dublin
+
 Module: BSEN40090
+
 Supervisors: Prof. Colm O'Donnell, Dr. Zhenjiao Du
 
 What this is
@@ -67,5 +70,5 @@ For ridge regression, importance is the absolute value of the standardised coeff
 Contact
 
 Tanay Raote
-25220655@ucdconnect.ie
+
 UCD School of Biosystems and Food Engineering

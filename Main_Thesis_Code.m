@@ -1,4 +1,4 @@
-%% Main_Thesis_Reproduction.m
+%% Main_Thesis_Code.m
 % Tanay Raote (25220655) | BSEN40090 | UCD
 % Supervisors: Prof. Colm O'Donnell, Dr. Zhenjiao Du
 % Please refer to the readme file for instructions on how to run the code
